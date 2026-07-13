@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6d5bd0, #4facfe);
+  font-family: "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  padding: 24px;
+}
+
+.app {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  padding: 32px;
+  width: 100%;
+  max-width: 720px;
+  max-height: 96vh;
+  overflow-y: auto;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 24px;
+  color: #333;
+}
+
+.panel.hidden {
+  display: none;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #6d5bd0;
+}
+
+button {
+  background: #6d5bd0;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+button:hover {
+  background: #5b49bd;
+}
+
+.error {
+  color: #d64545;
+  font-size: 13px;
+  min-height: 18px;
+  margin: 8px 0 0;
+}
+
+#ladderCanvas {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.controls button {
+  width: 200px;
+}
+
+#startAllBtn {
+  background: #4facfe;
+}
+
+#startAllBtn:hover {
+  background: #2f9dfb;
+}
+
+.results-log {
+  text-align: center;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.result-line {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
